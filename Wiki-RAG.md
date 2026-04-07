@@ -36,3 +36,6 @@
 | 29 | Informe de pruebas funcionales | 28 | 1 | 1 | 1 | 1 |
 | 30 | Informe de evaluación de latencia | 28 | 1 | 1 | 1 | 1 |
 | 31 | Informe de seguridad | 28 | 1 | 1 | 1 | 1 |
+
+## Diagrama Ruta Critica
+https://lucid.app/lucidspark/4284855d-bc80-4180-961c-890e4156e007/edit?viewport_loc=6806%2C-3700%2C12000%2C6081%2C0_0&invitationId=inv_d56d53c7-7172-42a1-bf1c-51bd7515233f
