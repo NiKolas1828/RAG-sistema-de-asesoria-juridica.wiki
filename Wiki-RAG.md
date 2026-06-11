@@ -24,13 +24,13 @@
 | 17 | Servicio de orquestación RAG | 12, 16 | 4 | 3 | 4 | 5 |
 | 18 | Módulo de gestión de sesiones | 17 | 10 | 7 | 10 | 12 |
 | 19 | Test de backend implementados | 18 | 1 | 1 | 1 | 2 |
-| 20 | Documento de diseño IU/UX | 1 | 1 | 1 | 1 | 2 |
-| 21 | Interfaz de usuario implementada | 20 | 6 | 4 | 6 | 7 |
-| 22 | Test frontend implementados | 21 | 1 | 1 | 1 | 2 |
+| 20 | Creación bot de telegram | 1 | 1 | 1 | 1 | 2 |
+| 21 | Configuración recepción de mensajes | 20 | 6 | 4 | 6 | 7 |
+| 22 | Integración del bot con API | 21 | 1 | 1 | 1 | 2 |
 | 23 | Documento de arquitectura de despliegue | 1 | 1 | 1 | 1 | 2 |
 | 24 | Entorno de bases de datos vectorial desplegado | 9, 23 | 1 | 1 | 1 | 1 |
 | 25 | Backend desplegado | 19, 24 | 1 | 1 | 1 | 1 |
-| 26 | Frontend desplegado | 22, 23 | 1 | 1 | 1 | 1 |
+| 26 | Mostrar respuestas generadas por el RAG | 22 | 1 | 1 | 1 | 1 |
 | 27 | Contenedores Docker configurados | 24, 25, 26 | 1 | 1 | 1 | 1 |
 | 28 | Plan y casos de pruebas | 25, 26 | 3 | 2 | 3 | 4 |
 | 29 | Informe de pruebas funcionales | 28 | 1 | 1 | 1 | 1 |
