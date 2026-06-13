@@ -43,3 +43,5 @@ https://lucid.app/lucidspark/4284855d-bc80-4180-961c-890e4156e007/edit?viewport_
 ## Gestión de Riesgos
 [Ver documento](<gestion_de_riesgos_rag.pdf>)
 
+## Presupuesto EVM
+[Ver documento](<Presupuesto-Proyecto-EVM.xlsx>)
